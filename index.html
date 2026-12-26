@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eee9fa"><title>Ёлка твоего будущего · StudyCats</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="app">
+<div class="snow" aria-hidden="true"></div>
+<header><button class="brand" id="home" aria-label="Вернуться к ёлке">studycats<span>✦</span></button><div class="event">27 декабря <span>·</span> Новогоднее шоу</div><div class="header-right"><div id="progress" aria-label="Украшения на ёлке"></div><button class="icon-btn" id="fullscreen" aria-label="Полноэкранный режим" title="Полноэкранный режим">⛶</button><button class="icon-btn" id="settings" title="Управление ведущего" aria-label="Управление ведущего">⚙</button></div></header>
+<main id="stage" aria-live="polite"></main>
+<footer><span id="hint"></span><nav><button id="back" class="ghost">← Назад</button><button id="next" class="primary">Дальше →</button></nav></footer>
+<dialog id="admin"><form method="dialog"><h2>Пульт ведущего</h2><p>Переходы для репетиции и восстановления эфира.</p><div id="jumps"></div><h3>Победители розыгрыша</h3><p>Внесите результаты внешнего рандомайзера. Используйте публичные идентификаторы с согласия победителей.</p><div id="winner-fields"></div><div class="admin-actions"><button type="button" class="primary" id="save-winners">Сохранить</button><button type="button" class="ghost danger" id="reset">Сбросить игру</button><button class="ghost" value="cancel">Закрыть</button></div></form></dialog>
+</div><script src="content.js"></script><script src="app.js"></script></body></html>
